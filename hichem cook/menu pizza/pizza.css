@@ -1,0 +1,49 @@
+body{
+    font-family: font-family Georgia, serif;
+    
+}
+.big_menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border-radius: 10px;
+     box-shadow: 0px 4px 8px 2px rgb(75, 75, 75);
+     background-color: rgb(143, 209, 227);
+     padding: 10px;
+}
+.up{
+    color: red;
+    text-align: center;
+    font-size: 60px;
+}
+.jus{
+    border-radius: 10px;
+     box-shadow: 0px 4px 8px 2px rgb(75, 75, 75);
+     padding: 80px 50px;
+     background-color: gold;
+}
+.q{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-items: center
+}
+.munue{
+    border-radius: 10px;
+     box-shadow: 0px 4px 8px 2px rgb(75, 75, 75);
+     padding: 50px;
+     background-color: gold;
+
+
+}
+
+
+.e{
+    display: flex;
+    flex-direction:column;
+
+}
+h2{
+    font-size: 35px;
+    color: rgb(103, 33, 33);
+}
